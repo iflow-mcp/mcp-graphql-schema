@@ -1,5 +1,5 @@
 {
-  "name": "mcp-graphql-schema",
+  "name": "@iflow-mcp/mcp-graphql-schema",
   "version": "0.0.2",
   "type": "module",
   "sideEffects": false,
